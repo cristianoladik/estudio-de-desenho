@@ -1,0 +1,15 @@
+{
+  "name": "Estúdio de Desenho",
+  "short_name": "Desenho",
+  "description": "App de desenho e animação quadro a quadro que roda no navegador.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#17181c",
+  "theme_color": "#17181c",
+  "icons": [
+    { "src": "icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
